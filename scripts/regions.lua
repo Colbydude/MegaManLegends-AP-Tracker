@@ -1133,32 +1133,28 @@ REGION_DATA = {
     )
 }
 
-local function findRegionByLocation(targetLocationId)
-    local mapping_entry = LOCATION_MAPPING[targetLocationId];
-
-    if not mapping_entry then
-        print(string.format("onLocation: could not find location mapping for id %s", targetLocationId))
+local regionByLocationName = {}
+for regionName, data in pairs(REGION_DATA) do
+    for _, locationName in ipairs(data.locationNameList) do
+        assert(not regionByLocationName[locationName], "Duplicate region for location: " .. locationName)
+        regionByLocationName[locationName] = regionName
     end
+end
 
-    local targetLocation = mapping_entry[1];
-    for regionName, data in pairs(REGION_DATA) do
-        for _, locName in ipairs(data.locationNameList) do
-            if locName == targetLocation then
-                return regionName
-            end
-        end
-    end
-
-    return nil
+local regionByLocationId = {}
+for locationId, mappingEntry in pairs(LOCATION_MAPPING) do
+    local regionName = regionByLocationName[mappingEntry[1]]
+    assert(regionName, "No region for mapped location: " .. mappingEntry[1])
+    regionByLocationId[locationId] = regionName
 end
 
 function isLocationAccessible(targetLocationId)
     local startRegion = "Ocean Tower - Room 1" -- @TODO: Load this value if starting location is ever randomized.
 
     -- Find region this location is in.
-    local targetRegion = findRegionByLocation(tonumber(targetLocationId)) -- @NOTE: Params in access_rules are passed as strings
+    local targetRegion = regionByLocationId[tonumber(targetLocationId)] -- Params in access_rules are passed as strings.
     if not targetRegion then
-        print("Location '" .. targetLocationId .. "' not found in any region data.")
+        print("Location '" .. tostring(targetLocationId) .. "' not found in any region data.")
         return false
     end
 
