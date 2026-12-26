@@ -10,7 +10,7 @@
                 "v_alignment": "center",
                 "item_margin": "4,4",
                 "item_size": "64,48",
-                "rows": [["starting_weapon"]]
+                "rows": [["shuffle_starting_special_weapon"]]
             }
         ]
     },

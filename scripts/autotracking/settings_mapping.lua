@@ -1,4 +1,8 @@
 SLOT_CODES = {
+    shuffleStartingSpecialWeapon = {
+        code = "shuffle_starting_special_weapon",
+        type = "toggle",
+    },
     startingSpecialWeapon = {
         code = "starting_weapon",
         type = "progressive",

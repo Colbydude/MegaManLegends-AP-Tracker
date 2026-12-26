@@ -219,7 +219,13 @@ function onClear(slot_data)
 
                     if object then
                         if SLOT_CODES[opKey].type == "toggle" then
-                            object.Active = opValue
+                            if opValue == true or opValue == 1 then
+                                object.Active = true
+                            elseif opValue == false or opValue == 0 then
+                                object.Active = false
+                            else
+                                print(string.format("Invalid toggle setting %s: %s", opKey, tostring(opValue)))
+                            end
                         elseif SLOT_CODES[opKey].type == "progressive" then
                             object.CurrentStage = SLOT_CODES[opKey].mapping[opValue]
                         end

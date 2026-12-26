@@ -4,6 +4,7 @@
         "type": "progressive",
         "allow_disabled": false,
         "loop": true,
+        "initial_stage_idx": 11,
         "stages": [
             {
                 "img": "images/weapons/normal_arm.png",
@@ -90,6 +91,13 @@
                 "name": "Shuffle Starting Weapon - Shining Laser"
             }
         ]
+    },
+    {
+        "name": "Starting Weapon / Shuffle",
+        "type": "toggle_badged",
+        "base_item": "starting_weapon",
+        "img": "images/overlays/random.png",
+        "codes": "shuffle_starting_special_weapon"
     },
     {
         "name": "Shuffle Citizen's Card",
