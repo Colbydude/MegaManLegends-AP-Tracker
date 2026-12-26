@@ -51,7 +51,7 @@
                 "sections": [
                     {
                         "name": "Escape",
-                        "access_rules": ["$isLocationAccessible|3"]
+                        "access_rules": ["$isLocationAccessible|95"]
                     }
                 ]
             }

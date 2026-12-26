@@ -135,5 +135,5 @@ LOCATION_MAPPING = {
     [133] = { "Activate the emergency system", "@Clozer Woods Sub-Gate/Emergency System/Activated" },
     [134] = { "Activate unlock sub-cities", "@Main Gate/Terminal/Unlock Sub-Cities" },
     [135] = { "Gai-nee Tooren defeated", "@Uptown/Sub-City/Gai-nee Tooren defeated" },
-    [999] = { "Juno defeated", "@Main Gate/Juno/Defeated" },
+    [136] = { "Juno defeated", "@Main Gate/Juno/Defeated" },
 }

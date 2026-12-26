@@ -132,7 +132,8 @@
                 "sections": [
                     {
                         "name": "Unlock Sub-Cities",
-                        "access_rules": ["$isLocationAccessible|134"]
+                        "access_rules": ["$isLocationAccessible|134"],
+                        "visibility_rules": ["$is_setting_randomized|shuffle_sub_cities_unlock"]
                     }
                 ]
             },
@@ -149,7 +150,7 @@
                 "sections": [
                     {
                         "name": "Defeated",
-                        "access_rules": ["$isLocationAccessible|999"]
+                        "access_rules": ["$isLocationAccessible|136"]
                     }
                 ]
             }

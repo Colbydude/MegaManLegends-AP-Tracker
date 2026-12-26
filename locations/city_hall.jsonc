@@ -14,11 +14,13 @@
                 "sections": [
                     {
                         "name": "Earn Class B License",
-                        "access_rules": ["$isLocationAccessible|131"]
+                        "access_rules": ["$isLocationAccessible|131"],
+                        "visibility_rules": ["$is_setting_randomized|shuffle_class_b_license"]
                     },
                     {
                         "name": "Earn Class A License",
-                        "access_rules": ["$isLocationAccessible|132"]
+                        "access_rules": ["$isLocationAccessible|132"],
+                        "visibility_rules": ["$is_setting_randomized|shuffle_class_a_license"]
                     }
                 ]
             },

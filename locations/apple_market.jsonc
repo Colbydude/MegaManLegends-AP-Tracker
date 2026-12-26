@@ -94,7 +94,8 @@
                 "sections": [
                     {
                         "name": "Rescue the shop owner's husband",
-                        "access_rules": ["$isLocationAccessible|104"]
+                        "access_rules": ["$isLocationAccessible|104"],
+                        "visibility_rules": ["shuffle_starting_special_weapon"]
                     }
                 ]
             }

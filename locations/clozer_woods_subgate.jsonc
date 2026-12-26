@@ -217,7 +217,8 @@
                 "sections": [
                     {
                         "name": "Activated",
-                        "access_rules": ["$isLocationAccessible|133"]
+                        "access_rules": ["$isLocationAccessible|133"],
+                        "visibility_rules": ["$is_setting_randomized|shuffle_main_gate_unlock"]
                     }
                 ]
             }

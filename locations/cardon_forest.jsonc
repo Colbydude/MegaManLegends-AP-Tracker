@@ -30,7 +30,8 @@
                 "sections": [
                     {
                         "name": "Earned",
-                        "access_rules": ["$isLocationAccessible|130"]
+                        "access_rules": ["$isLocationAccessible|130"],
+                        "visibility_rules": ["$is_setting_randomized|shuffle_citizens_card"]
                     }
                 ]
             }

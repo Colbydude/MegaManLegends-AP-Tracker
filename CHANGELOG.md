@@ -6,6 +6,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to the version set in [MMLAP](https://github.com/functorial/MMLAP),
 which is then suffixed with an incremental version number for this project.
 
+## Unreleased
+
+### Changed
+
+- Hide checks that are not in the item pool for the selected settings.
+- Reachability logic optimizations.
+
+### Fixed
+
+- Support for randomized starting weapon actually works now.
+- Flutter access now requires the Red Refractor, rather than just the ability to obtain it.
+- Yellow Refractor related checks now respect vanilla and open Class A License settings.
+- Corrected the Ocean Tower escape and Juno location IDs.
+
 ## [v0.3.0.1]
 
 ### Added

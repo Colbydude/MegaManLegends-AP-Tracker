@@ -76,6 +76,10 @@ function has_adapter_plug()
 end
 
 -- Location Logic
+function is_setting_randomized(code)
+    return get_setting(code) == 1
+end
+
 function is_main_gate_accessible()
     return has("maingateunlock") or
         get_setting("shuffle_main_gate_unlock") == 2 or
@@ -187,7 +191,7 @@ function can_defeat_marlwolf()
 end
 
 function can_steal_yellow_refractor()
-    return has_cardon_forest_keys() and has("classalicense")
+    return has_cardon_forest_keys() and is_class_a_license_accessible()
 end
 
 function can_steal_red_refractor()
