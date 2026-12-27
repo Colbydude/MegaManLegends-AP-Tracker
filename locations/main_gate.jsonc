@@ -32,7 +32,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|85"]
+                        "access_rules": ["$isLocationAccessible|85"],
+                        "chest_unopened_img": "images/icons/holes/main_gate_hole_2.png",
+                        "chest_opened_img": "images/icons/holes/main_gate_hole_2_grayscale.png"
                     }
                 ]
             },
@@ -48,7 +50,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|86"]
+                        "access_rules": ["$isLocationAccessible|86"],
+                        "chest_unopened_img": "images/icons/holes/main_gate_hole_2.png",
+                        "chest_opened_img": "images/icons/holes/main_gate_hole_2_grayscale.png"
                     }
                 ]
             },
@@ -64,7 +68,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|87"]
+                        "access_rules": ["$isLocationAccessible|87"],
+                        "chest_unopened_img": "images/icons/holes/main_gate_hole_2.png",
+                        "chest_opened_img": "images/icons/holes/main_gate_hole_2_grayscale.png"
                     }
                 ]
             },
@@ -98,7 +104,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|89"]
+                        "access_rules": ["$isLocationAccessible|89"],
+                        "chest_unopened_img": "images/icons/holes/main_gate_hole_1.png",
+                        "chest_opened_img": "images/icons/holes/main_gate_hole_1_grayscale.png"
                     }
                 ]
             },
@@ -133,7 +141,9 @@
                     {
                         "name": "Unlock Sub-Cities",
                         "access_rules": ["$isLocationAccessible|134"],
-                        "visibility_rules": ["$is_setting_randomized|shuffle_sub_cities_unlock"]
+                        "visibility_rules": [
+                            "$is_setting_randomized|shuffle_sub_cities_unlock"
+                        ]
                     }
                 ]
             },

@@ -14,7 +14,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|63"]
+                        "access_rules": ["$isLocationAccessible|63"],
+                        "chest_unopened_img": "images/icons/holes/lake_jyun_hole_1.png",
+                        "chest_opened_img": "images/icons/holes/lake_jyun_hole_1_grayscale.png"
                     }
                 ]
             },
@@ -30,7 +32,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|64"]
+                        "access_rules": ["$isLocationAccessible|64"],
+                        "chest_unopened_img": "images/icons/holes/lake_jyun_hole_1.png",
+                        "chest_opened_img": "images/icons/holes/lake_jyun_hole_1_grayscale.png"
                     }
                 ]
             },
@@ -64,7 +68,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|66"]
+                        "access_rules": ["$isLocationAccessible|66"],
+                        "chest_unopened_img": "images/icons/holes/lake_jyun_hole_1.png",
+                        "chest_opened_img": "images/icons/holes/lake_jyun_hole_1_grayscale.png"
                     }
                 ]
             },
@@ -80,7 +86,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|67"]
+                        "access_rules": ["$isLocationAccessible|67"],
+                        "chest_unopened_img": "images/icons/holes/lake_jyun_hole_1.png",
+                        "chest_opened_img": "images/icons/holes/lake_jyun_hole_1_grayscale.png"
                     }
                 ]
             },
@@ -168,7 +176,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|72"]
+                        "access_rules": ["$isLocationAccessible|72"],
+                        "chest_unopened_img": "images/icons/holes/lake_jyun_hole_1.png",
+                        "chest_opened_img": "images/icons/holes/lake_jyun_hole_1_grayscale.png"
                     }
                 ]
             },

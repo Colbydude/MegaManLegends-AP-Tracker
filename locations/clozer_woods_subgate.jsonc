@@ -14,7 +14,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|73"]
+                        "access_rules": ["$isLocationAccessible|73"],
+                        "chest_unopened_img": "images/icons/holes/clozer_subgate_hole_1.png",
+                        "chest_opened_img": "images/icons/holes/clozer_subgate_hole_1_grayscale.png"
                     }
                 ]
             },
@@ -30,7 +32,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|74"]
+                        "access_rules": ["$isLocationAccessible|74"],
+                        "chest_unopened_img": "images/icons/holes/clozer_subgate_hole_1.png",
+                        "chest_opened_img": "images/icons/holes/clozer_subgate_hole_1_grayscale.png"
                     }
                 ]
             },
@@ -82,7 +86,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|77"]
+                        "access_rules": ["$isLocationAccessible|77"],
+                        "chest_unopened_img": "images/icons/holes/clozer_subgate_hole_2.png",
+                        "chest_opened_img": "images/icons/holes/clozer_subgate_hole_2_grayscale.png"
                     }
                 ]
             },
@@ -98,7 +104,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|78"]
+                        "access_rules": ["$isLocationAccessible|78"],
+                        "chest_unopened_img": "images/icons/holes/clozer_subgate_hole_2.png",
+                        "chest_opened_img": "images/icons/holes/clozer_subgate_hole_2_grayscale.png"
                     }
                 ]
             },
@@ -114,7 +122,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|79"]
+                        "access_rules": ["$isLocationAccessible|79"],
+                        "chest_unopened_img": "images/icons/holes/clozer_subgate_hole_2.png",
+                        "chest_opened_img": "images/icons/holes/clozer_subgate_hole_2_grayscale.png"
                     }
                 ]
             },
@@ -130,7 +140,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|80"]
+                        "access_rules": ["$isLocationAccessible|80"],
+                        "chest_unopened_img": "images/icons/holes/clozer_subgate_hole_2.png",
+                        "chest_opened_img": "images/icons/holes/clozer_subgate_hole_2_grayscale.png"
                     }
                 ]
             },
@@ -218,7 +230,9 @@
                     {
                         "name": "Activated",
                         "access_rules": ["$isLocationAccessible|133"],
-                        "visibility_rules": ["$is_setting_randomized|shuffle_main_gate_unlock"]
+                        "visibility_rules": [
+                            "$is_setting_randomized|shuffle_main_gate_unlock"
+                        ]
                     }
                 ]
             }

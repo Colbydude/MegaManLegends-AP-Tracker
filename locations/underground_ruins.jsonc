@@ -1,6 +1,8 @@
 [
     {
         "name": "Underground Ruins",
+        "chest_unopened_img": "images/icons/chest_closed.png",
+        "chest_opened_img": "images/icons/chest_open.png",
         "children": [
             {
                 "name": "Junk store man chest",
@@ -14,9 +16,7 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|23"],
-                        "chest_unopened_img": "images/icons/chest_closed.png",
-                        "chest_opened_img": "images/icons/chest_open.png"
+                        "access_rules": ["$isLocationAccessible|23"]
                     }
                 ]
             },
@@ -32,7 +32,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|24"]
+                        "access_rules": ["$isLocationAccessible|24"],
+                        "chest_unopened_img": "images/icons/holes/underground_ruins_hole_1.png",
+                        "chest_opened_img": "images/icons/holes/underground_ruins_hole_1_grayscale.png"
                     }
                 ]
             },
@@ -48,9 +50,7 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|25"],
-                        "chest_unopened_img": "images/icons/chest_closed.png",
-                        "chest_opened_img": "images/icons/chest_open.png"
+                        "access_rules": ["$isLocationAccessible|25"]
                     }
                 ]
             },
@@ -66,9 +66,7 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|26"],
-                        "chest_unopened_img": "images/icons/chest_closed.png",
-                        "chest_opened_img": "images/icons/chest_open.png"
+                        "access_rules": ["$isLocationAccessible|26"]
                     }
                 ]
             },
@@ -84,9 +82,7 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|27"],
-                        "chest_unopened_img": "images/icons/chest_closed.png",
-                        "chest_opened_img": "images/icons/chest_open.png"
+                        "access_rules": ["$isLocationAccessible|27"]
                     }
                 ]
             },
@@ -102,9 +98,7 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|28"],
-                        "chest_unopened_img": "images/icons/chest_closed.png",
-                        "chest_opened_img": "images/icons/chest_open.png"
+                        "access_rules": ["$isLocationAccessible|28"]
                     }
                 ]
             },
@@ -120,7 +114,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|29"]
+                        "access_rules": ["$isLocationAccessible|29"],
+                        "chest_unopened_img": "images/icons/holes/underground_ruins_hole_2.png",
+                        "chest_opened_img": "images/icons/holes/underground_ruins_hole_2_grayscale.png"
                     }
                 ]
             },
@@ -136,7 +132,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|30"]
+                        "access_rules": ["$isLocationAccessible|30"],
+                        "chest_unopened_img": "images/icons/holes/underground_ruins_hole_2.png",
+                        "chest_opened_img": "images/icons/holes/underground_ruins_hole_2_grayscale.png"
                     }
                 ]
             },
@@ -152,9 +150,7 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|31"],
-                        "chest_unopened_img": "images/icons/chest_closed.png",
-                        "chest_opened_img": "images/icons/chest_open.png"
+                        "access_rules": ["$isLocationAccessible|31"]
                     }
                 ]
             },
@@ -170,9 +166,7 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|32"],
-                        "chest_unopened_img": "images/icons/chest_closed.png",
-                        "chest_opened_img": "images/icons/chest_open.png"
+                        "access_rules": ["$isLocationAccessible|32"]
                     }
                 ]
             },
@@ -188,7 +182,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|33"]
+                        "access_rules": ["$isLocationAccessible|33"],
+                        "chest_unopened_img": "images/icons/holes/underground_ruins_hole_1.png",
+                        "chest_opened_img": "images/icons/holes/underground_ruins_hole_1_grayscale.png"
                     }
                 ]
             },
@@ -204,7 +200,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|34"]
+                        "access_rules": ["$isLocationAccessible|34"],
+                        "chest_unopened_img": "images/icons/holes/underground_ruins_hole_1.png",
+                        "chest_opened_img": "images/icons/holes/underground_ruins_hole_1_grayscale.png"
                     }
                 ]
             },
@@ -220,9 +218,7 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|35"],
-                        "chest_unopened_img": "images/icons/chest_closed.png",
-                        "chest_opened_img": "images/icons/chest_open.png"
+                        "access_rules": ["$isLocationAccessible|35"]
                     }
                 ]
             },
@@ -238,7 +234,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|36"]
+                        "access_rules": ["$isLocationAccessible|36"],
+                        "chest_unopened_img": "images/icons/holes/underground_ruins_hole_2.png",
+                        "chest_opened_img": "images/icons/holes/underground_ruins_hole_2_grayscale.png"
                     }
                 ]
             },
@@ -254,7 +252,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|37"]
+                        "access_rules": ["$isLocationAccessible|37"],
+                        "chest_unopened_img": "images/icons/holes/underground_ruins_hole_1.png",
+                        "chest_opened_img": "images/icons/holes/underground_ruins_hole_1_grayscale.png"
                     }
                 ]
             },
@@ -270,9 +270,7 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|38"],
-                        "chest_unopened_img": "images/icons/chest_closed.png",
-                        "chest_opened_img": "images/icons/chest_open.png"
+                        "access_rules": ["$isLocationAccessible|38"]
                     }
                 ]
             },
@@ -288,9 +286,7 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|39"],
-                        "chest_unopened_img": "images/icons/chest_closed.png",
-                        "chest_opened_img": "images/icons/chest_open.png"
+                        "access_rules": ["$isLocationAccessible|39"]
                     }
                 ]
             },
@@ -306,9 +302,7 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|40"],
-                        "chest_unopened_img": "images/icons/chest_closed.png",
-                        "chest_opened_img": "images/icons/chest_open.png"
+                        "access_rules": ["$isLocationAccessible|40"]
                     }
                 ]
             },
@@ -324,9 +318,7 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|41"],
-                        "chest_unopened_img": "images/icons/chest_closed.png",
-                        "chest_opened_img": "images/icons/chest_open.png"
+                        "access_rules": ["$isLocationAccessible|41"]
                     }
                 ]
             },
@@ -342,7 +334,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|42"]
+                        "access_rules": ["$isLocationAccessible|42"],
+                        "chest_unopened_img": "images/icons/holes/underground_ruins_hole_1.png",
+                        "chest_opened_img": "images/icons/holes/underground_ruins_hole_1_grayscale.png"
                     }
                 ]
             },
@@ -358,7 +352,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|43"]
+                        "access_rules": ["$isLocationAccessible|43"],
+                        "chest_unopened_img": "images/icons/holes/underground_ruins_hole_1.png",
+                        "chest_opened_img": "images/icons/holes/underground_ruins_hole_1_grayscale.png"
                     }
                 ]
             },
@@ -374,7 +370,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|44"]
+                        "access_rules": ["$isLocationAccessible|44"],
+                        "chest_unopened_img": "images/icons/holes/underground_ruins_hole_1.png",
+                        "chest_opened_img": "images/icons/holes/underground_ruins_hole_1_grayscale.png"
                     }
                 ]
             },
@@ -390,9 +388,7 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|45"],
-                        "chest_unopened_img": "images/icons/chest_closed.png",
-                        "chest_opened_img": "images/icons/chest_open.png"
+                        "access_rules": ["$isLocationAccessible|45"]
                     }
                 ]
             },
@@ -408,9 +404,7 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|46"],
-                        "chest_unopened_img": "images/icons/chest_closed.png",
-                        "chest_opened_img": "images/icons/chest_open.png"
+                        "access_rules": ["$isLocationAccessible|46"]
                     }
                 ]
             },
@@ -426,9 +420,7 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|47"],
-                        "chest_unopened_img": "images/icons/chest_closed.png",
-                        "chest_opened_img": "images/icons/chest_open.png"
+                        "access_rules": ["$isLocationAccessible|47"]
                     }
                 ]
             },
@@ -444,9 +436,7 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|48"],
-                        "chest_unopened_img": "images/icons/chest_closed.png",
-                        "chest_opened_img": "images/icons/chest_open.png"
+                        "access_rules": ["$isLocationAccessible|48"]
                     }
                 ]
             },
@@ -462,9 +452,7 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|49"],
-                        "chest_unopened_img": "images/icons/chest_closed.png",
-                        "chest_opened_img": "images/icons/chest_open.png"
+                        "access_rules": ["$isLocationAccessible|49"]
                     }
                 ]
             },
@@ -480,9 +468,7 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|50"],
-                        "chest_unopened_img": "images/icons/chest_closed.png",
-                        "chest_opened_img": "images/icons/chest_open.png"
+                        "access_rules": ["$isLocationAccessible|50"]
                     }
                 ]
             },
@@ -498,9 +484,7 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|51"],
-                        "chest_unopened_img": "images/icons/chest_closed.png",
-                        "chest_opened_img": "images/icons/chest_open.png"
+                        "access_rules": ["$isLocationAccessible|51"]
                     }
                 ]
             },
@@ -516,7 +500,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|52"]
+                        "access_rules": ["$isLocationAccessible|52"],
+                        "chest_unopened_img": "images/icons/holes/underground_ruins_hole_1.png",
+                        "chest_opened_img": "images/icons/holes/underground_ruins_hole_1_grayscale.png"
                     }
                 ]
             },

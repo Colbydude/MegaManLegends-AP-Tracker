@@ -14,7 +14,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|54"]
+                        "access_rules": ["$isLocationAccessible|54"],
+                        "chest_unopened_img": "images/icons/holes/cardon_subgate_hole_1.png",
+                        "chest_opened_img": "images/icons/holes/cardon_subgate_hole_1_grayscale.png"
                     }
                 ]
             },
@@ -30,7 +32,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|55"]
+                        "access_rules": ["$isLocationAccessible|55"],
+                        "chest_unopened_img": "images/icons/holes/cardon_subgate_hole_3.png",
+                        "chest_opened_img": "images/icons/holes/cardon_subgate_hole_3_grayscale.png"
                     }
                 ]
             },
@@ -64,7 +68,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|57"]
+                        "access_rules": ["$isLocationAccessible|57"],
+                        "chest_unopened_img": "images/icons/holes/cardon_subgate_hole_2.png",
+                        "chest_opened_img": "images/icons/holes/cardon_subgate_hole_2_grayscale.png"
                     }
                 ]
             },
@@ -80,7 +86,9 @@
                 "sections": [
                     {
                         "name": "Item",
-                        "access_rules": ["$isLocationAccessible|58"]
+                        "access_rules": ["$isLocationAccessible|58"],
+                        "chest_unopened_img": "images/icons/holes/cardon_subgate_hole_2.png",
+                        "chest_opened_img": "images/icons/holes/cardon_subgate_hole_2_grayscale.png"
                     }
                 ]
             },
